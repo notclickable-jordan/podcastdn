@@ -38,7 +38,7 @@ export function PodcastCard({ podcast }: PodcastCardProps) {
               {podcast.description}
             </p>
           )}
-          <div className="flex items-center gap-3 mt-1.5 text-muted-foreground text-xs">
+          <div className="flex flex-col sm:flex-row sm:items-center gap-0.5 sm:gap-3 mt-1.5 text-muted-foreground text-xs">
             <span className="flex items-center gap-1">
               <Music className="w-3 h-3" />
               {podcast._count.episodes} episode

@@ -29,3 +29,9 @@ A self-hosted YouTube video/playlist to podcast generator that uploads to S3 and
 <img src="./static/screenshot1.jpg" alt="Sign in page" />
 <img src="./static/screenshot2.jpg" alt="Podcast list page" />
 <img src="./static/screenshot3.jpg" alt="Individual podcast page" />
+
+# Version history
+
+## 1.0.1
+
+- Improved mobile view
