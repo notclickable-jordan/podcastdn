@@ -37,7 +37,7 @@ export default async function PodcastDetailPage({
   return (
     <div className="space-y-8">
       {/* Top bar: back link + action buttons */}
-      <div className="items-center grid grid-cols-[1fr_auto]">
+      <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
         <Link
           href="/podcasts"
           className="inline-flex items-center gap-1.5 text-muted-foreground hover:text-foreground text-sm transition-colors"
@@ -45,7 +45,7 @@ export default async function PodcastDetailPage({
           <ArrowLeft className="w-4 h-4" />
           Back to podcasts
         </Link>
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-2 flex-wrap">
           <AddContentDialog podcastId={podcast.id} />
           <ExportPodcastButton podcastId={podcast.id} />
           <PublishRssButton podcastId={podcast.id} />
