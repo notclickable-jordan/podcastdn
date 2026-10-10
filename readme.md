@@ -30,6 +30,16 @@ A self-hosted YouTube video/playlist to podcast generator that uploads to S3 and
 <img src="./static/screenshot2.jpg" alt="Podcast list page" />
 <img src="./static/screenshot3.jpg" alt="Individual podcast page" />
 
+# Tagging commits
+
+This repo uses tags to deploy versions of this application. Example:
+
+``` bash
+git tag -a v1.0.2 -m "Release v1.0.2"
+git push origin main
+git push origin v1.0.2
+```
+
 # Version history
 
 ## 1.0.2
