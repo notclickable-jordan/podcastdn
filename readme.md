@@ -42,6 +42,10 @@ git push origin v1.0.2
 
 # Version history
 
+## 1.0.3
+
+- Version bump
+
 ## 1.0.2
 
 - Version bump
